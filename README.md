@@ -1,6 +1,6 @@
 # Kamil AI Chatbot
 
-Philosophical AI chatbot by Zain — Stoic, Islamic, Existential and Debate modes, real-time chat with Socket.IO, conversation memory (last 8 messages), typing indicator, and an optional OpenAI-compatible AI backend. Without an API key it runs in offline reflection mode, so it works out of the box.
+Philosophical AI chatbot by Zain — Stoic, Islamic, Existential and Debate and Poetry modes, real-time chat with Socket.IO, conversation memory (last 8 messages), typing indicator, and an multi-AI fallback chain (OpenAI-compatible, Groq, Gemini, OpenRouter — tried in order; set AI_ENSEMBLE=1 to query all configured AIs in parallel and synthesise the best answer; offline reflection if none configured). Without an API key it runs in offline reflection mode, so it works out of the box.
 
 ## Run it
 ```bash
