@@ -1,0 +1,8 @@
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#0b0f1a;color:#e8e4d8}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 120px}h1{margin:8px 0 4px}.sub{opacity:.75;margin-bottom:16px}
+.modes{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.modes button,.send{background:#1b2440;color:#e8e4d8;border:1px solid #c9a86a;border-radius:999px;padding:8px 14px;cursor:pointer}
+.modes button.active{background:#c9a86a;color:#111}.msg{padding:12px 14px;border-radius:14px;margin:10px 0;white-space:pre-wrap;line-height:1.5}
+.me{background:#23305c;margin-left:15%}.kamil{background:#141b30;border:1px solid #2b375c;margin-right:15%}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#0b0f1a;padding:14px;display:flex;gap:8px;justify-content:center}
+.bar input{width:min(620px,80vw);padding:12px;border-radius:999px;border:1px solid #c9a86a;background:#141b30;color:#fff}
+.typing{opacity:.7;font-style:italic}
