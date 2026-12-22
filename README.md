@@ -23,3 +23,6 @@ cd server && npm test
 cd client && npm run build
 ```
 CI runs both on every push.
+
+## Self-improvement (human-approved)
+`POST /api/self-improve/propose` with `{ "feedback": ["too long", "more poetry"] }` returns proposed prompt/code changes. Kamil never applies or deploys changes itself — Zain reviews and merges.
