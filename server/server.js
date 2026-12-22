@@ -4,6 +4,7 @@ const cors = require("cors");
 require("dotenv").config();
 const { Server } = require("socket.io");
 const { generateResponse, cleanMode } = require("./services/aiService");
+const { proposeImprovements } = require("./services/selfImprove");
 const app = express();
 const origins = (process.env.CLIENT_ORIGIN || "http://localhost:5173").split(",").map(s=>s.trim());
 app.use(cors({ origin: origins })); app.use(express.json({ limit: "32kb" }));
@@ -13,6 +14,7 @@ app.post("/api/chat", async (req,res)=>{
   if (!text || typeof text !== "string") return res.status(400).json({ error:"text is required" });
   res.json({ user:"Kamil", mode: cleanMode(mode), text: await generateResponse(text, mode, Array.isArray(history)?history:[]) });
 });
+app.post("/api/self-improve/propose", (req,res)=>res.json(proposeImprovements(req.body?.feedback)));
 const server = http.createServer(app);
 const io = new Server(server, { cors:{ origin: origins } });
 io.on("connection", socket=>{
