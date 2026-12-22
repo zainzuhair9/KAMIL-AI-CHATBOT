@@ -1,14 +1,19 @@
 {
   "name": "kamil-server",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "main": "server.js",
   "scripts": {
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test tests/aiService.test.js"
   },
   "dependencies": {
     "express": "^4.18.2",
     "socket.io": "^4.7.0",
     "cors": "^2.8.5",
     "dotenv": "^16.0.0"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
